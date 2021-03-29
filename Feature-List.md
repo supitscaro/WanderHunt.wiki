@@ -6,6 +6,8 @@
    * Products belong to a category of activity and can show related activities
    * Products have a date that they were added/created
    * Products have a discussion board linked to the product
+   * Users are able to create a new product via a set form
+       * They will fill out all of the proper information and the product will appear on the homepage and in searches
 * Profile Page- Users have a profile page displaying information about them
    * User will have a profile page with a profile photo, short bio, and background header picture
    * There is a section of the page containing products they have upvoted.
