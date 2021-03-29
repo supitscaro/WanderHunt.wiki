@@ -16,7 +16,7 @@
    * Each comment can be recommended/upvoted
    * The comments are ordered by date
    * The comments are nested below if they are comments on comments (stretch)
-*Search- Users can search products and users via a search bar
+* Search- Users can search products and users via a search bar
    * The search will return the users and products that match the search keywords
    * Can search by date created, location, or topic
    * There is a filter feature that can allow users to search via category
