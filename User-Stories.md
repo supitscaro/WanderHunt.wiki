@@ -1,5 +1,7 @@
 # User Stories
+
 -   Log in/Sign Up
+
 	- As an unregistered user I want to sign up to the website
 
 		-   While I’m on the sign up page I want to be able to enter my email, username, and password as well as validate my password on the form
@@ -32,9 +34,7 @@
 
 			-   I want to be redirected to the home page
     
-
 -   Search
-    
 
 	-   As a user when I go to search
     
@@ -44,14 +44,10 @@
 
 			-  I want to be able to select between either users or products
     
-			-   I want to be able to see the votes/recommendations of other users for the products
-    
 
 -   Post/New Products
-    
 
 	-   As a user when I want to create a new post
-    
 
 		-   I would want a section to upload photos of my adventure
     
@@ -84,4 +80,13 @@
 		-   I want the comments to be sorted by date posted
     
 		-   I want the ability to upvote the product as long as I’m not the owner of the post
--     User Profiles
+
+- Profile Page
+
+	- As a user when I visit a profile page
+
+		- I want to see the products the user has commented on displayed in a list
+		
+		- I want to see a profile picture and description displayed at the top of the page
+
+	
