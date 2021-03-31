@@ -84,3 +84,4 @@
 		-   I want the comments to be sorted by date posted
     
 		-   I want the ability to upvote the product as long as I’m not the owner of the post
+-     User Profiles
