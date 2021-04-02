@@ -14,11 +14,11 @@ This page allows the user to sign up for the website.  It will have a form to co
 - `GET /sign-up`
 - `POST /sign-up`
 
-## `/:username`
+## `users/:id`
 This page will display the profile picture of the associated username as well as a description and id.  It will show a list of products that the user has commented on below the profile information at the top of the page. It will have an edit profile button which will take them to the settings page that auto-populates with existing data and allows edits to the profile.
 - `GET /:username`
 
-## `/:id/settings`
+## `users/:id/settings`
 This page has a profile and header photo for your profile that you can see and edit. You can also edit your personal information such as name and short description.
 - `GET /:id/settings`
 - `PUT /:id/settings`
