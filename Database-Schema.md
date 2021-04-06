@@ -18,11 +18,11 @@
 | gallery     | array     | not null              |
 | user_id     | int       | not null, foreign key |
 | activity_id | int       | not null, foreign key |
-| location_id | int       | not null, foreign key |
+| state_id | int       | not null, foreign key |
 | created_at  | datetime  | not null              |
 - `user_id` references `user` table
 - `activity_id` references `activity` table
-- `location_id` references `location` table
+- `state_id` references `states` table
 
 ## `comments`
 | column name | data type | details               |
@@ -35,7 +35,7 @@
 - `user_id` references `user` table
 - `post_id` references `post` table
 
-## `state`
+## `states`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
